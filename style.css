@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+
+header {
+  background: #004aad;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+}
+header .tagline {
+  font-style: italic;
+}
+header input {
+  margin: 10px;
+  padding: 8px;
+  width: 60%;
+}
+header button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.courses-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+}
+
+/* Course cards */
+.course-card {
+  width: 70%;
+  padding: 20px;
+  margin: 10px 0;
+  text-align: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+.course-card:hover {
+  transform: scale(1.05);
+}
+.math { background: #e63946; }
+.science { background: #2a9d8f; }
+.literature { background: #f4a261; }
+.waec { background: #264653; }
+.jamb { background: #6a4c93; }
+
+/* Topics */
+.topics {
+  display: none;
+  margin: 10px 0 20px;
+  padding: 10px;
+  width: 65%;
+  border-left: 4px solid #004aad;
+  background: #fff;
+  border-radius: 6px;
+}
+.topics a {
+  display: block;
+  margin: 5px 0;
+  text-decoration: none;
+  color: #333;
+}
+.topics a:hover {
+  color: #004aad;
+}
+
+/* Highlight search */
+.highlight {
+  background: yellow;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 15px;
+  margin-top: 30px;
+}
+footer a {
+  color: #4da6ff;
+}
+
+/* Watermark */
+.watermark {
+  position: fixed;
+  bottom: 20%;
+  right: 10%;
+  font-size: 5em;
+  color: rgba(0,0,0,0.1);
+  transform: rotate(-30deg);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Back to Top */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #004aad;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+#topBtn:hover {
+  background: #0066ff;
+}

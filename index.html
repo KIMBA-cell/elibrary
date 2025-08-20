@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-Library</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>E-Library</h1>
+    <p class="tagline">Your gateway to knowledge – anytime, anywhere.</p>
+    <input type="text" id="searchBar" placeholder="Search courses or topics..."/>
+    <button id="clearSearch">Clear</button>
+  </header>
+
+  <main>
+    <div class="courses-container">
+      <!-- Mathematics -->
+      <div class="course-card math" data-target="mathTopics">
+        <span class="title-text">Mathematics</span>
+      </div>
+      <div class="topics" id="mathTopics">
+        <a href="pdfs/algebra.pdf" target="_blank"><span class="topic-text">Algebra</span></a>
+        <a href="pdfs/geometry.pdf" target="_blank"><span class="topic-text">Geometry</span></a>
+        <a href="pdfs/trigonometry.pdf" target="_blank"><span class="topic-text">Trigonometry</span></a>
+        <a href="pdfs/calculus.pdf" target="_blank"><span class="topic-text">Calculus</span></a>
+      </div>
+
+      <!-- Science -->
+      <div class="course-card science" data-target="scienceTopics">
+        <span class="title-text">Science</span>
+      </div>
+      <div class="topics" id="scienceTopics">
+        <a href="pdfs/physics.pdf" target="_blank"><span class="topic-text">Physics</span></a>
+        <a href="pdfs/chemistry.pdf" target="_blank"><span class="topic-text">Chemistry</span></a>
+        <a href="pdfs/biology.pdf" target="_blank"><span class="topic-text">Biology</span></a>
+        <a href="pdfs/life-science.pdf" target="_blank"><span class="topic-text">Life Science</span></a>
+      </div>
+
+      <!-- Literature -->
+      <div class="course-card literature" data-target="litTopics">
+        <span class="title-text">Literature</span>
+      </div>
+      <div class="topics" id="litTopics">
+        <a href="pdfs/prose.pdf" target="_blank"><span class="topic-text">Prose</span></a>
+        <a href="pdfs/poetry.pdf" target="_blank"><span class="topic-text">Poetry</span></a>
+        <a href="pdfs/drama.pdf" target="_blank"><span class="topic-text">Drama</span></a>
+      </div>
+
+      <!-- WAEC -->
+      <div class="course-card waec" data-target="waecTopics">
+        <span class="title-text">WAEC Past Questions</span>
+      </div>
+      <div class="topics" id="waecTopics">
+        <a href="pdfs/waec-mathematics.pdf" target="_blank"><span class="topic-text">Mathematics WAEC</span></a>
+        <a href="pdfs/waec-english.pdf" target="_blank"><span class="topic-text">English WAEC</span></a>
+        <a href="pdfs/waec-science.pdf" target="_blank"><span class="topic-text">Science WAEC</span></a>
+      </div>
+
+      <!-- JAMB -->
+      <div class="course-card jamb" data-target="jambTopics">
+        <span class="title-text">JAMB Past Questions</span>
+      </div>
+      <div class="topics" id="jambTopics">
+        <a href="pdfs/jamb-mathematics.pdf" target="_blank"><span class="topic-text">JAMB Mathematics</span></a>
+        <a href="pdfs/jamb-english.pdf" target="_blank"><span class="topic-text">JAMB English</span></a>
+        <a href="pdfs/jamb-science.pdf" target="_blank"><span class="topic-text">JAMB Science</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>For help or feedback, contact:  
+      <a href="mailto:abubakarmustaphakimba@gmail.com">abubakarmustaphakimba@gmail.com</a>
+    </p>
+    <p>&copy; 2025 E-Library | All rights reserved.</p>
+    <p>📚 Powered by Knowledge. 🌍 Designed for Students.</p>
+  </footer>
+
+  <div class="watermark">KIMBA</div>
+  <button id="topBtn">⬆ Back to Top</button>
+  <script src="script.js"></script>
+</body>
+</html>
